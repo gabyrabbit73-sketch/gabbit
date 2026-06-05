@@ -1,0 +1,3 @@
+# Supabase sensitive files
+supabase/*.ps1
+supabase/schema_request.json
